@@ -31,8 +31,10 @@ The following are baseline estimates for running the Windows desktop application
 | --- | --- |
 | OS | Windows 7 or later |
 | Processor | 64-bit dual-core processor or better |
-| RAM | 2 GB minimum; 4 GB maximum |
-| Storage | 150 MB free space for installation; additional space for projects |
+| RAM | 2 GB minimum; 4 GB recommended for typical projects; 8 GB or more recommended for large projects |
+| Storage | 150 MB free space for installation; additional space for project files and working data |
+
+For a large project with around 200 GB of stored files, plan for at least 200 GB of available storage in addition to the installation space, and 8 GB or more of RAM. Actual memory use depends on project activity, extensions, and build tools; leave extra storage for generated files and backups.
 
 ## Quick Installation & Verification
 
