@@ -5,7 +5,7 @@
 **A fast, lightweight code editor for a focused modern workflow.**
 
 [![Latest release](https://img.shields.io/github/v/release/nyxaraindia/ns-code-releases?label=latest%20release)](https://github.com/nyxaraindia/ns-code-releases/releases)
-[![Windows](https://img.shields.io/badge/platform-Windows%2010%2F11-0078D6?logo=windows&logoColor=white)](#system-requirements)
+[![Windows](https://img.shields.io/badge/platform-Windows%207%20or%20later-0078D6?logo=windows&logoColor=white)](#system-requirements)
 [![GitHub downloads](https://img.shields.io/github/downloads/nyxaraindia/ns-code-releases/total?label=downloads)](https://github.com/nyxaraindia/ns-code-releases/releases)
 
 [**Download for Windows (.exe)**](https://github.com/nyxaraindia/ns-code-releases/releases)
@@ -29,10 +29,10 @@ The following are baseline estimates for running the Windows desktop application
 
 | Component | Baseline |
 | --- | --- |
-| OS | Windows 10 or later, 64-bit |
+| OS | Windows 7 or later |
 | Processor | 64-bit dual-core processor or better |
-| RAM | 4 GB minimum; 8 GB recommended for larger projects |
-| Storage | 250 MB free space for installation; additional space for projects |
+| RAM | 2 GB minimum; 4 GB maximum |
+| Storage | 150 MB free space for installation; additional space for projects |
 
 ## Quick Installation & Verification
 
